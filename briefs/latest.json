@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "items": [
     {
       "source": "Huberman Lab (YouTube)",
@@ -107,6 +107,14 @@
     },
     {
       "source": "Nature 最新研究",
+      "title_en": "What’s going on with AI and Internet encryption?",
+      "title_cn": "What’s going on with AI and Internet encryption?",
+      "desc_en": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03989-x\">doi:10.1038/d41586-026-03989-x</a></p>We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography.",
+      "desc_cn": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03989-x\">doi:10.1038/d41586-026-03989-x</a></p>We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography.",
+      "link": "https://www.nature.com/articles/d41586-026-03989-x"
+    },
+    {
+      "source": "Nature 最新研究",
       "title_en": "A rare runaway pulsar hurtles away from home",
       "title_cn": "A rare runaway pulsar hurtles away from home",
       "desc_en": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03915-1\">doi:10.1038/d41586-026-03915-1</a></p>A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
@@ -115,51 +123,43 @@
     },
     {
       "source": "Nature 最新研究",
-      "title_en": "What the world’s biggest AI research conference reveals about the future of the field",
-      "title_cn": "What the world’s biggest AI research conference reveals about the future of the field",
-      "desc_en": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-02726-8\">doi:10.1038/d41586-026-02726-8</a></p>As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.",
-      "desc_cn": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-02726-8\">doi:10.1038/d41586-026-02726-8</a></p>As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.",
-      "link": "https://www.nature.com/articles/d41586-026-02726-8"
-    },
-    {
-      "source": "Nature 最新研究",
-      "title_en": "The suns of Jupiter",
-      "title_cn": "The suns of Jupiter",
-      "desc_en": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03526-w\">doi:10.1038/d41586-026-03526-w</a></p>Gas pressure.",
-      "desc_cn": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03526-w\">doi:10.1038/d41586-026-03526-w</a></p>Gas pressure.",
-      "link": "https://www.nature.com/articles/d41586-026-03526-w"
+      "title_en": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+      "title_cn": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+      "desc_en": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03930-2\">doi:10.1038/d41586-026-03930-2</a></p>Race to develop engineered tissue for damaged hearts heats up.",
+      "desc_cn": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03930-2\">doi:10.1038/d41586-026-03930-2</a></p>Race to develop engineered tissue for damaged hearts heats up.",
+      "link": "https://www.nature.com/articles/d41586-026-03930-2"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Five killed in explosives accident at Russian nuclear centre, officials say",
-      "title_cn": "Five killed in explosives accident at Russian nuclear centre, officials say",
-      "desc_en": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in the town of Sarov.",
-      "desc_cn": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in the town of Sarov.",
-      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+      "title_en": "Huang said 'I do not recall' 138 times in closed-door testimony",
+      "title_cn": "Huang said 'I do not recall' 138 times in closed-door testimony",
+      "desc_en": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "desc_cn": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "title_cn": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "desc_en": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
-      "desc_cn": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+      "title_en": "The biggest revelations of Jensen Huang's week in Washington",
+      "title_cn": "The biggest revelations of Jensen Huang's week in Washington",
+      "desc_en": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "desc_cn": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-      "title_cn": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-      "desc_en": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
-      "desc_cn": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
-      "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss"
+      "title_en": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "title_cn": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "desc_en": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "desc_cn": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "title_cn": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "desc_en": "There has been a backlash against extending the TV licence to cover streaming services.",
-      "desc_cn": "There has been a backlash against extending the TV licence to cover streaming services.",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
+      "title_en": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "title_cn": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "desc_en": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "desc_cn": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
