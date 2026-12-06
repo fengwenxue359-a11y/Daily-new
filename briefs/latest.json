@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "items": [
     {
       "source": "Huberman Lab (YouTube)",
@@ -99,6 +99,14 @@
     },
     {
       "source": "Nature 最新研究",
+      "title_en": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "title_cn": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "desc_en": "<p>Nature, Published online: 05 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03994-0\">doi:10.1038/d41586-026-03994-0</a></p>OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
+      "desc_cn": "<p>Nature, Published online: 05 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03994-0\">doi:10.1038/d41586-026-03994-0</a></p>OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
+      "link": "https://www.nature.com/articles/d41586-026-03994-0"
+    },
+    {
+      "source": "Nature 最新研究",
       "title_en": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
       "title_cn": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
       "desc_en": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11503-6\">doi:10.1038/s41586-026-11503-6</a></p>Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
@@ -122,44 +130,36 @@
       "link": "https://www.nature.com/articles/d41586-026-03915-1"
     },
     {
-      "source": "Nature 最新研究",
-      "title_en": "‘Exciting times’: stem-cell treatments for heart failure show promise",
-      "title_cn": "‘Exciting times’: stem-cell treatments for heart failure show promise",
-      "desc_en": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03930-2\">doi:10.1038/d41586-026-03930-2</a></p>Race to develop engineered tissue for damaged hearts heats up.",
-      "desc_cn": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03930-2\">doi:10.1038/d41586-026-03930-2</a></p>Race to develop engineered tissue for damaged hearts heats up.",
-      "link": "https://www.nature.com/articles/d41586-026-03930-2"
+      "source": "BBC 国际新闻",
+      "title_en": "US military executes Fort Hood attacker by firing squad",
+      "title_cn": "US military executes Fort Hood attacker by firing squad",
+      "desc_en": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "desc_cn": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Huang said 'I do not recall' 138 times in closed-door testimony",
-      "title_cn": "Huang said 'I do not recall' 138 times in closed-door testimony",
-      "desc_en": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-      "desc_cn": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+      "title_en": "Surfer dies in shark attack in eastern Australia",
+      "title_cn": "Surfer dies in shark attack in eastern Australia",
+      "desc_en": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+      "desc_cn": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "The biggest revelations of Jensen Huang's week in Washington",
-      "title_cn": "The biggest revelations of Jensen Huang's week in Washington",
-      "desc_en": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-      "desc_cn": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+      "title_en": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "title_cn": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "desc_en": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "desc_cn": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "title_cn": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "desc_en": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "desc_cn": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC 国际新闻",
-      "title_en": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "title_cn": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "desc_en": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "desc_cn": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+      "title_en": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "title_cn": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "desc_en": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "desc_cn": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
