@@ -1,6 +1,14 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "items": [
+    {
+      "source": "Huberman Lab (YouTube)",
+      "title_en": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
+      "title_cn": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
+      "desc_en": "Dr. Vinod Menon, PhD, Professor of Psychiatry and Behavioral Sciences at Stanford University, is an expert on brain networks for attention, learning and creativity. We discuss what underlies difficulty focusing and science-based tools for managing distraction. We also discuss autism, meditation, stimulants such as nicotine and caffeine, and lesser-known actionable tools to improve focus, learning, creativity and mood.\n\nShow notes: https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon\n\nThank you to our sponsors\nAG1: https://drinkag1.com/huberman\nEight Sleep: https",
+      "desc_cn": "Dr. Vinod Menon, PhD, Professor of Psychiatry and Behavioral Sciences at Stanford University, is an expert on brain networks for attention, learning and creativity. We discuss what underlies difficulty focusing and science-based tools for managing distraction. We also discuss autism, meditation, stimulants such as nicotine and caffeine, and lesser-known actionable tools to improve focus, learning, creativity and mood.\n\nShow notes: https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon\n\nThank you to our sponsors\nAG1: https://drinkag1.com/huberman\nEight Sleep: https",
+      "link": "https://www.youtube.com/watch?v=2MVPbYbZ7ao"
+    },
     {
       "source": "Huberman Lab (YouTube)",
       "title_en": "DELIBERATE COLD TO IMPROVE MEMORY (?!)",
@@ -24,14 +32,6 @@
       "desc_en": "Dr. Larry Cahill, PhD, is a Professor of Neurobiology and Behavior at the University of California, Irvine, and expert on male versus female differences in memory formation and recall, and the roles of stress and hormones in those differences.\n\nWe discuss how men and women remember the same events differently and how estrogen, testosterone, etc. shift what gets remembered, and why.\n\nWe also discuss false memories, the impact of trauma and birth control on memory, and the need for modern medicine to embrace male vs. female differences in brain processing to deliver effective therapeutics for al",
       "desc_cn": "Dr. Larry Cahill, PhD, is a Professor of Neurobiology and Behavior at the University of California, Irvine, and expert on male versus female differences in memory formation and recall, and the roles of stress and hormones in those differences.\n\nWe discuss how men and women remember the same events differently and how estrogen, testosterone, etc. shift what gets remembered, and why.\n\nWe also discuss false memories, the impact of trauma and birth control on memory, and the need for modern medicine to embrace male vs. female differences in brain processing to deliver effective therapeutics for al",
       "link": "https://www.youtube.com/shorts/ZXWTTacxvJc"
-    },
-    {
-      "source": "Huberman Lab (YouTube)",
-      "title_en": "Male and Female Differences in Memory | Dr. Larry Cahill",
-      "title_cn": "Male and Female Differences in Memory | Dr. Larry Cahill",
-      "desc_en": "Dr. Larry Cahill, PhD, is a Professor of Neurobiology and Behavior at the University of California, Irvine, and an expert on male versus female differences in memory formation and recall and on the roles that stress and hormones play in those differences. We discuss how men and women remember the same events differently, and how estrogen, testosterone and other hormones shift what gets remembered and why. We also discuss false memories, how trauma and birth control affect memory, and why modern medicine needs to account for male versus female differences in brain processing to deliver effectiv",
-      "desc_cn": "Dr. Larry Cahill, PhD, is a Professor of Neurobiology and Behavior at the University of California, Irvine, and an expert on male versus female differences in memory formation and recall and on the roles that stress and hormones play in those differences. We discuss how men and women remember the same events differently, and how estrogen, testosterone and other hormones shift what gets remembered and why. We also discuss false memories, how trauma and birth control affect memory, and why modern medicine needs to account for male versus female differences in brain processing to deliver effectiv",
-      "link": "https://www.youtube.com/watch?v=MqVTEJSLqr0"
     },
     {
       "source": "华尔街日报 - 科技",
@@ -99,67 +99,67 @@
     },
     {
       "source": "Nature 最新研究",
-      "title_en": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
-      "title_cn": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
-      "desc_en": "<p>Nature, Published online: 05 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03994-0\">doi:10.1038/d41586-026-03994-0</a></p>OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
-      "desc_cn": "<p>Nature, Published online: 05 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03994-0\">doi:10.1038/d41586-026-03994-0</a></p>OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
-      "link": "https://www.nature.com/articles/d41586-026-03994-0"
+      "title_en": "Versatile antibody defangs two types of snake-venom toxins",
+      "title_cn": "Versatile antibody defangs two types of snake-venom toxins",
+      "desc_en": "<p>Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03901-7\">doi:10.1038/d41586-026-03901-7</a></p>Immune molecule protects mice against lethal compounds made by some species of cobra and mamba.",
+      "desc_cn": "<p>Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03901-7\">doi:10.1038/d41586-026-03901-7</a></p>Immune molecule protects mice against lethal compounds made by some species of cobra and mamba.",
+      "link": "https://www.nature.com/articles/d41586-026-03901-7"
     },
     {
       "source": "Nature 最新研究",
-      "title_en": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-      "title_cn": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-      "desc_en": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11503-6\">doi:10.1038/s41586-026-11503-6</a></p>Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-      "desc_cn": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11503-6\">doi:10.1038/s41586-026-11503-6</a></p>Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-      "link": "https://www.nature.com/articles/s41586-026-11503-6"
+      "title_en": "<i>Nature</i>’s 10: Ten people who helped to shape science in 2026",
+      "title_cn": "<i>Nature</i>’s 10: Ten people who helped to shape science in 2026",
+      "desc_en": "<p>Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03739-z\">doi:10.1038/d41586-026-03739-z</a></p>A mathematician taking on AI giants, a glacier scientist trying to save lives, and an oncologist scoring a victory against one of the deadliest forms of cancer; these are a few of the people who made a mark on science in 2026.",
+      "desc_cn": "<p>Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03739-z\">doi:10.1038/d41586-026-03739-z</a></p>A mathematician taking on AI giants, a glacier scientist trying to save lives, and an oncologist scoring a victory against one of the deadliest forms of cancer; these are a few of the people who made a mark on science in 2026.",
+      "link": "https://www.nature.com/articles/d41586-026-03739-z"
     },
     {
       "source": "Nature 最新研究",
-      "title_en": "What’s going on with AI and Internet encryption?",
-      "title_cn": "What’s going on with AI and Internet encryption?",
-      "desc_en": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03989-x\">doi:10.1038/d41586-026-03989-x</a></p>We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography.",
-      "desc_cn": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03989-x\">doi:10.1038/d41586-026-03989-x</a></p>We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography.",
-      "link": "https://www.nature.com/articles/d41586-026-03989-x"
+      "title_en": "Amoebas as big as cauliflowers and bright night skies: Books in brief",
+      "title_cn": "Amoebas as big as cauliflowers and bright night skies: Books in brief",
+      "desc_en": "<p>Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04002-1\">doi:10.1038/d41586-026-04002-1</a></p>Andrew Robinson reviews five of the best science picks.",
+      "desc_cn": "<p>Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04002-1\">doi:10.1038/d41586-026-04002-1</a></p>Andrew Robinson reviews five of the best science picks.",
+      "link": "https://www.nature.com/articles/d41586-026-04002-1"
     },
     {
       "source": "Nature 最新研究",
-      "title_en": "A rare runaway pulsar hurtles away from home",
-      "title_cn": "A rare runaway pulsar hurtles away from home",
-      "desc_en": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03915-1\">doi:10.1038/d41586-026-03915-1</a></p>A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
-      "desc_cn": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03915-1\">doi:10.1038/d41586-026-03915-1</a></p>A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
-      "link": "https://www.nature.com/articles/d41586-026-03915-1"
+      "title_en": "Photochemical deconstruction of alkenes into alkylating reagents",
+      "title_cn": "Photochemical deconstruction of alkenes into alkylating reagents",
+      "desc_en": "<p>Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11502-7\">doi:10.1038/s41586-026-11502-7</a></p>Photochemical deconstruction of alkenes into alkylating reagents",
+      "desc_cn": "<p>Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11502-7\">doi:10.1038/s41586-026-11502-7</a></p>Photochemical deconstruction of alkenes into alkylating reagents",
+      "link": "https://www.nature.com/articles/s41586-026-11502-7"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Eisenkot says he is ready to form Israeli government",
-      "title_cn": "Eisenkot says he is ready to form Israeli government",
-      "desc_en": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
-      "desc_cn": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
-      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+      "title_en": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+      "title_cn": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+      "desc_en": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+      "desc_cn": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "'They hate you', Zelensky warns UK about Russia",
-      "title_cn": "'They hate you', Zelensky warns UK about Russia",
-      "desc_en": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks, especially on its financial markets.",
-      "desc_cn": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks, especially on its financial markets.",
-      "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+      "title_en": "Two years after Assad, optimism gives way to realism in Syria",
+      "title_cn": "Two years after Assad, optimism gives way to realism in Syria",
+      "desc_en": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+      "desc_cn": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "title_cn": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "desc_en": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-      "desc_cn": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+      "title_en": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "title_cn": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "desc_en": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "desc_cn": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-      "title_cn": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-      "desc_en": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-      "desc_cn": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+      "title_en": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "title_cn": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "desc_en": "Nvidia's general counsel Tim Teter made a series of revelations when he was questioned by Congress.",
+      "desc_cn": "Nvidia's general counsel Tim Teter made a series of revelations when he was questioned by Congress.",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
