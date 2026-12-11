@@ -1,6 +1,14 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "items": [
+    {
+      "source": "Huberman Lab (YouTube)",
+      "title_en": "Essentials: The Science of Meditation & Effective Meditation Practices",
+      "title_cn": "Essentials: The Science of Meditation & Effective Meditation Practices",
+      "desc_en": "In this episode of ⁠Huberman Lab Essentials⁠, I explain the neuroscience of meditation and how different practices can improve focus, mood, emotional regulation and sleep. I discuss how to select the best meditation practice for your specific goals and how to use different breathing patterns to increase alertness or promote relaxation. I also share practical tools for developing a short, consistent meditation practice and explain how yoga nidra and non-sleep deep rest (NSDR) enhance relaxation and can improve sleep.\n\nShow notes: https://www.hubermanlab.com/episode/essentials-the-science-of-med",
+      "desc_cn": "In this episode of ⁠Huberman Lab Essentials⁠, I explain the neuroscience of meditation and how different practices can improve focus, mood, emotional regulation and sleep. I discuss how to select the best meditation practice for your specific goals and how to use different breathing patterns to increase alertness or promote relaxation. I also share practical tools for developing a short, consistent meditation practice and explain how yoga nidra and non-sleep deep rest (NSDR) enhance relaxation and can improve sleep.\n\nShow notes: https://www.hubermanlab.com/episode/essentials-the-science-of-med",
+      "link": "https://www.youtube.com/watch?v=XViYVrtQgYo"
+    },
     {
       "source": "Huberman Lab (YouTube)",
       "title_en": "Use Reflection to Unlock Creative Insights | Dr. Vinod Menon",
@@ -24,14 +32,6 @@
       "desc_en": "In short, yes.\n\nDeliberate cold exposure is a reliable way to increase adrenaline in the body, norepinephrine in the brain and dopamine in the body (and emerging data in animals and humans points to parallel increases in brain dopaminergic tone when peripheral dopamine increases sharply— but more data needed for that point). BTW: deliberate cold has a fairly negligible effect on cortisol in most conditions. (In men and women).\n\nThis week on the Huberman Lab podcast with Dr. Larry Cahill, top memory expert and neuroscientist from UC Irvine, we discuss why deliberate cold exposure following lear",
       "desc_cn": "In short, yes.\n\nDeliberate cold exposure is a reliable way to increase adrenaline in the body, norepinephrine in the brain and dopamine in the body (and emerging data in animals and humans points to parallel increases in brain dopaminergic tone when peripheral dopamine increases sharply— but more data needed for that point). BTW: deliberate cold has a fairly negligible effect on cortisol in most conditions. (In men and women).\n\nThis week on the Huberman Lab podcast with Dr. Larry Cahill, top memory expert and neuroscientist from UC Irvine, we discuss why deliberate cold exposure following lear",
       "link": "https://www.youtube.com/shorts/eUQrj0fTl8Y"
-    },
-    {
-      "source": "Huberman Lab (YouTube)",
-      "title_en": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
-      "title_cn": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
-      "desc_en": "In this episode of Huberman Lab Essentials, my guest is Dr. Andy Galpin, PhD, Executive Director of the Human Performance Center at Parker University and an expert in exercise physiology and optimizing athletic performance. We discuss the science of endurance training and practical strategies to improve cardiovascular fitness and metabolic flexibility. We explain how to select exercises and incorporate exercise “snacks,” high-intensity intervals, and long-duration steady-state training to build endurance, enhance physical performance and support long-term health.\n\nShow notes: https://www.huber",
-      "desc_cn": "In this episode of Huberman Lab Essentials, my guest is Dr. Andy Galpin, PhD, Executive Director of the Human Performance Center at Parker University and an expert in exercise physiology and optimizing athletic performance. We discuss the science of endurance training and practical strategies to improve cardiovascular fitness and metabolic flexibility. We explain how to select exercises and incorporate exercise “snacks,” high-intensity intervals, and long-duration steady-state training to build endurance, enhance physical performance and support long-term health.\n\nShow notes: https://www.huber",
-      "link": "https://www.youtube.com/watch?v=69dViygYEyI"
     },
     {
       "source": "华尔街日报 - 科技",
@@ -67,6 +67,30 @@
     },
     {
       "source": "经济学人 - 国际",
+      "title_en": "Business",
+      "title_cn": "Business",
+      "desc_en": "",
+      "desc_cn": "",
+      "link": "https://www.economist.com/the-world-this-week/2026/12/10/business"
+    },
+    {
+      "source": "经济学人 - 国际",
+      "title_en": "Politics",
+      "title_cn": "Politics",
+      "desc_en": "",
+      "desc_cn": "",
+      "link": "https://www.economist.com/the-world-this-week/2026/12/10/politics"
+    },
+    {
+      "source": "经济学人 - 国际",
+      "title_en": "Cartoon: Donald Trump’s ballroom",
+      "title_cn": "Cartoon: Donald Trump’s ballroom",
+      "desc_en": "A lighter take on the news",
+      "desc_cn": "A lighter take on the news",
+      "link": "https://www.economist.com/the-world-this-week/2026/12/10/cartoon-donald-trumps-ballroom"
+    },
+    {
+      "source": "经济学人 - 国际",
       "title_en": "Politics",
       "title_cn": "Politics",
       "desc_en": "",
@@ -74,28 +98,28 @@
       "link": "https://www.economist.com/the-world-this-week/2026/12/03/politics"
     },
     {
-      "source": "经济学人 - 国际",
-      "title_en": "Business",
-      "title_cn": "Business",
-      "desc_en": "",
-      "desc_cn": "",
-      "link": "https://www.economist.com/the-world-this-week/2026/12/03/business"
+      "source": "Nature 最新研究",
+      "title_en": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+      "title_cn": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+      "desc_en": "<p>Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03914-2\">doi:10.1038/d41586-026-03914-2</a></p>Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer.",
+      "desc_cn": "<p>Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03914-2\">doi:10.1038/d41586-026-03914-2</a></p>Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer.",
+      "link": "https://www.nature.com/articles/d41586-026-03914-2"
     },
     {
-      "source": "经济学人 - 国际",
-      "title_en": "Cartoon: Jensen Huang before Congress",
-      "title_cn": "Cartoon: Jensen Huang before Congress",
-      "desc_en": "A lighter take on the news",
-      "desc_cn": "A lighter take on the news",
-      "link": "https://www.economist.com/the-world-this-week/2026/12/03/cartoon-jensen-huang-before-congress"
+      "source": "Nature 最新研究",
+      "title_en": "The last famous astronaut",
+      "title_cn": "The last famous astronaut",
+      "desc_en": "<p>Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03530-0\">doi:10.1038/d41586-026-03530-0</a></p>Reality check.",
+      "desc_cn": "<p>Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03530-0\">doi:10.1038/d41586-026-03530-0</a></p>Reality check.",
+      "link": "https://www.nature.com/articles/d41586-026-03530-0"
     },
     {
-      "source": "经济学人 - 国际",
-      "title_en": "Cover Story newsletter: Robots will have a staggering economic impact",
-      "title_cn": "Cover Story newsletter: Robots will have a staggering economic impact",
-      "desc_en": "An exclusive look at how we designed our cover",
-      "desc_cn": "An exclusive look at how we designed our cover",
-      "link": "https://www.economist.com/the-world-this-week/2026/11/30/cover-story-newsletter-robots-will-have-a-staggering-economic-impact"
+      "source": "Nature 最新研究",
+      "title_en": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
+      "title_cn": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
+      "desc_en": "<p>Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04061-4\">doi:10.1038/d41586-026-04061-4</a></p>Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.",
+      "desc_cn": "<p>Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04061-4\">doi:10.1038/d41586-026-04061-4</a></p>Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.",
+      "link": "https://www.nature.com/articles/d41586-026-04061-4"
     },
     {
       "source": "Nature 最新研究",
@@ -106,60 +130,36 @@
       "link": "https://www.nature.com/articles/d41586-026-03991-3"
     },
     {
-      "source": "Nature 最新研究",
-      "title_en": "How to spot a sham scientific society — and protect your reputation",
-      "title_cn": "How to spot a sham scientific society — and protect your reputation",
-      "desc_en": "<p>Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03758-w\">doi:10.1038/d41586-026-03758-w</a></p>As artificial-intelligence tools make it easy to create fraudulent academies overnight, research-integrity sleuths and university officials share how scientists can avoid being misled.",
-      "desc_cn": "<p>Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03758-w\">doi:10.1038/d41586-026-03758-w</a></p>As artificial-intelligence tools make it easy to create fraudulent academies overnight, research-integrity sleuths and university officials share how scientists can avoid being misled.",
-      "link": "https://www.nature.com/articles/d41586-026-03758-w"
-    },
-    {
-      "source": "Nature 最新研究",
-      "title_en": "I work with an astronaut on Earth-bound research — perhaps you could, too",
-      "title_cn": "I work with an astronaut on Earth-bound research — perhaps you could, too",
-      "desc_en": "<p>Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04034-7\">doi:10.1038/d41586-026-04034-7</a></p>Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders must nurture them.",
-      "desc_cn": "<p>Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04034-7\">doi:10.1038/d41586-026-04034-7</a></p>Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders must nurture them.",
-      "link": "https://www.nature.com/articles/d41586-026-04034-7"
-    },
-    {
-      "source": "Nature 最新研究",
-      "title_en": "Know your Santa Claws from your ski jumps? Take <i>Nature</i>’s festive science quiz",
-      "title_cn": "Know your Santa Claws from your ski jumps? Take <i>Nature</i>’s festive science quiz",
-      "desc_en": "<p>Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03855-w\">doi:10.1038/d41586-026-03855-w</a></p>Test your knowledge of astronomical disguises, champion robots, knitting conundrums and more!",
-      "desc_cn": "<p>Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03855-w\">doi:10.1038/d41586-026-03855-w</a></p>Test your knowledge of astronomical disguises, champion robots, knitting conundrums and more!",
-      "link": "https://www.nature.com/articles/d41586-026-03855-w"
+      "source": "BBC 国际新闻",
+      "title_en": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "title_cn": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "desc_en": "Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a \"terrorist act\".",
+      "desc_cn": "Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a \"terrorist act\".",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-      "title_cn": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-      "desc_en": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
-      "desc_cn": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
-      "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+      "title_en": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "title_cn": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "desc_en": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "desc_cn": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "title_cn": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "desc_en": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
-      "desc_cn": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
+      "title_en": "Eritreans flee to the mountains as military call-up intensifies",
+      "title_cn": "Eritreans flee to the mountains as military call-up intensifies",
+      "desc_en": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "desc_cn": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "title_cn": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "desc_en": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
-      "desc_cn": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
-      "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC 国际新闻",
-      "title_en": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-      "title_cn": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-      "desc_en": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
-      "desc_cn": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss"
+      "title_en": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "title_cn": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "desc_en": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "desc_cn": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
