@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "items": [
     {
       "source": "Huberman Lab (YouTube)",
@@ -67,6 +67,14 @@
     },
     {
       "source": "经济学人 - 国际",
+      "title_en": "Cover Story newsletter: How Putin’s war is wrecking Russia",
+      "title_cn": "Cover Story newsletter: How Putin’s war is wrecking Russia",
+      "desc_en": "An exclusive look at how we designed our cover",
+      "desc_cn": "An exclusive look at how we designed our cover",
+      "link": "https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia"
+    },
+    {
+      "source": "经济学人 - 国际",
       "title_en": "Business",
       "title_cn": "Business",
       "desc_en": "",
@@ -90,76 +98,68 @@
       "link": "https://www.economist.com/the-world-this-week/2026/12/10/cartoon-donald-trumps-ballroom"
     },
     {
-      "source": "经济学人 - 国际",
-      "title_en": "Politics",
-      "title_cn": "Politics",
-      "desc_en": "",
-      "desc_cn": "",
-      "link": "https://www.economist.com/the-world-this-week/2026/12/03/politics"
+      "source": "Nature 最新研究",
+      "title_en": "US lawmakers block controversial White House science overhaul",
+      "title_cn": "US lawmakers block controversial White House science overhaul",
+      "desc_en": "<p>Nature, Published online: 12 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04068-x\">doi:10.1038/d41586-026-04068-x</a></p>The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March.",
+      "desc_cn": "<p>Nature, Published online: 12 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04068-x\">doi:10.1038/d41586-026-04068-x</a></p>The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March.",
+      "link": "https://www.nature.com/articles/d41586-026-04068-x"
     },
     {
       "source": "Nature 最新研究",
-      "title_en": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
-      "title_cn": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
-      "desc_en": "<p>Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03914-2\">doi:10.1038/d41586-026-03914-2</a></p>Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer.",
-      "desc_cn": "<p>Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03914-2\">doi:10.1038/d41586-026-03914-2</a></p>Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer.",
-      "link": "https://www.nature.com/articles/d41586-026-03914-2"
+      "title_en": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+      "title_cn": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+      "desc_en": "<p>Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11528-x\">doi:10.1038/s41586-026-11528-x</a></p>Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+      "desc_cn": "<p>Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11528-x\">doi:10.1038/s41586-026-11528-x</a></p>Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+      "link": "https://www.nature.com/articles/s41586-026-11528-x"
     },
     {
       "source": "Nature 最新研究",
-      "title_en": "The last famous astronaut",
-      "title_cn": "The last famous astronaut",
-      "desc_en": "<p>Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03530-0\">doi:10.1038/d41586-026-03530-0</a></p>Reality check.",
-      "desc_cn": "<p>Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03530-0\">doi:10.1038/d41586-026-03530-0</a></p>Reality check.",
-      "link": "https://www.nature.com/articles/d41586-026-03530-0"
+      "title_en": "How humpback whales beat the heat in tropical waters",
+      "title_cn": "How humpback whales beat the heat in tropical waters",
+      "desc_en": "<p>Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03995-z\">doi:10.1038/d41586-026-03995-z</a></p>Large flippers and tails help the blubber-laden animals to keep their cool.",
+      "desc_cn": "<p>Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03995-z\">doi:10.1038/d41586-026-03995-z</a></p>Large flippers and tails help the blubber-laden animals to keep their cool.",
+      "link": "https://www.nature.com/articles/d41586-026-03995-z"
     },
     {
       "source": "Nature 最新研究",
-      "title_en": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
-      "title_cn": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
-      "desc_en": "<p>Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04061-4\">doi:10.1038/d41586-026-04061-4</a></p>Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.",
-      "desc_cn": "<p>Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04061-4\">doi:10.1038/d41586-026-04061-4</a></p>Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.",
-      "link": "https://www.nature.com/articles/d41586-026-04061-4"
-    },
-    {
-      "source": "Nature 最新研究",
-      "title_en": "The maggot makes the Malbec",
-      "title_cn": "The maggot makes the Malbec",
-      "desc_en": "<p>Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03991-3\">doi:10.1038/d41586-026-03991-3</a></p>Fruit-fly larvae can help to introduce yeasts to wine grapes, experiments in vineyards show.",
-      "desc_cn": "<p>Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03991-3\">doi:10.1038/d41586-026-03991-3</a></p>Fruit-fly larvae can help to introduce yeasts to wine grapes, experiments in vineyards show.",
-      "link": "https://www.nature.com/articles/d41586-026-03991-3"
+      "title_en": "Briefing Chat: Live from the world’s biggest AI conference",
+      "title_cn": "Briefing Chat: Live from the world’s biggest AI conference",
+      "desc_en": "<p>Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04071-2\">doi:10.1038/d41586-026-04071-2</a></p>We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research.",
+      "desc_cn": "<p>Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04071-2\">doi:10.1038/d41586-026-04071-2</a></p>We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research.",
+      "link": "https://www.nature.com/articles/d41586-026-04071-2"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-      "title_cn": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-      "desc_en": "Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a \"terrorist act\".",
-      "desc_cn": "Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a \"terrorist act\".",
-      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+      "title_en": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "title_cn": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "desc_en": "A number of people are dead and hundreds injured, local officials say.",
+      "desc_cn": "A number of people are dead and hundreds injured, local officials say.",
+      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "title_cn": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "desc_en": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-      "desc_cn": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+      "title_en": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "title_cn": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "desc_en": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "desc_cn": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Eritreans flee to the mountains as military call-up intensifies",
-      "title_cn": "Eritreans flee to the mountains as military call-up intensifies",
-      "desc_en": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-      "desc_cn": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss"
+      "title_en": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "title_cn": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "desc_en": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "desc_cn": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "title_cn": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "desc_en": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-      "desc_cn": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
+      "title_en": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "title_cn": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "desc_en": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "desc_cn": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
