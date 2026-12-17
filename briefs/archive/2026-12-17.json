@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "source": "华尔街日报 - 科技",
+      "title_en": "What to Know About China's DeepSeek AI",
+      "title_cn": "What to Know About China's DeepSeek AI",
+      "desc_en": "The Chinese upstart says it has trained high-performing AI models cheaply, without using the most advanced chips.",
+      "desc_cn": "The Chinese upstart says it has trained high-performing AI models cheaply, without using the most advanced chips.",
+      "link": "https://www.wsj.com/articles/deepseek-ai-china-tech-stocks-explained-ee6cc80e?mod=rss_Technology"
+    },
+    {
+      "source": "华尔街日报 - 科技",
+      "title_en": "Tech, Media & Telecom Roundup: Market Talk",
+      "title_cn": "Tech, Media & Telecom Roundup: Market Talk",
+      "desc_en": "DeepSeek, SoFi and more in the latest Market Talks covering Technology, Media and Telecom.",
+      "desc_cn": "DeepSeek, SoFi and more in the latest Market Talks covering Technology, Media and Telecom.",
+      "link": "https://www.wsj.com/articles/tech-media-telecom-roundup-market-talk-5908c510?mod=rss_Technology"
+    },
+    {
+      "source": "华尔街日报 - 科技",
+      "title_en": "Silicon Valley Is Raving About a Made-in-China AI Model",
+      "title_cn": "Silicon Valley Is Raving About a Made-in-China AI Model",
+      "desc_en": "DeepSeek is called “amazing and impressive” despite working with less-advanced chips.",
+      "desc_cn": "DeepSeek is called “amazing and impressive” despite working with less-advanced chips.",
+      "link": "https://www.wsj.com/articles/china-ai-deepseek-chatbot-6ac4ad33?mod=rss_Technology"
+    },
+    {
+      "source": "华尔街日报 - 科技",
+      "title_en": "Reid Hoffman Raises $24.6 Million for AI Cancer-Research Startup",
+      "title_cn": "Reid Hoffman Raises $24.6 Million for AI Cancer-Research Startup",
+      "desc_en": "The LinkedIn co-founder is starting Manas AI with “The Emperor of All Maladies” author Siddhartha Mukherjee.",
+      "desc_cn": "The LinkedIn co-founder is starting Manas AI with “The Emperor of All Maladies” author Siddhartha Mukherjee.",
+      "link": "https://www.wsj.com/articles/manas-ai-drug-discovery-reid-hoffman-93a6c023?mod=rss_Technology"
+    },
+    {
+      "source": "经济学人 - 国际",
+      "title_en": "Cover Story newsletter: How Putin’s war is wrecking Russia",
+      "title_cn": "Cover Story newsletter: How Putin’s war is wrecking Russia",
+      "desc_en": "An exclusive look at how we designed our cover",
+      "desc_cn": "An exclusive look at how we designed our cover",
+      "link": "https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia"
+    },
+    {
+      "source": "经济学人 - 国际",
+      "title_en": "Business",
+      "title_cn": "Business",
+      "desc_en": "",
+      "desc_cn": "",
+      "link": "https://www.economist.com/the-world-this-week/2026/12/10/business"
+    },
+    {
+      "source": "经济学人 - 国际",
+      "title_en": "Politics",
+      "title_cn": "Politics",
+      "desc_en": "",
+      "desc_cn": "",
+      "link": "https://www.economist.com/the-world-this-week/2026/12/10/politics"
+    },
+    {
+      "source": "经济学人 - 国际",
+      "title_en": "Cartoon: Donald Trump’s ballroom",
+      "title_cn": "Cartoon: Donald Trump’s ballroom",
+      "desc_en": "A lighter take on the news",
+      "desc_cn": "A lighter take on the news",
+      "link": "https://www.economist.com/the-world-this-week/2026/12/10/cartoon-donald-trumps-ballroom"
+    },
+    {
+      "source": "Nature 最新研究",
+      "title_en": "Gene-editing animal study retracted following death of child",
+      "title_cn": "Gene-editing animal study retracted following death of child",
+      "desc_en": "<p>Nature, Published online: 17 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04134-4\">doi:10.1038/d41586-026-04134-4</a></p>Authors of animal study failed to mention that they gave the therapy to a girl in China who died.",
+      "desc_cn": "<p>Nature, Published online: 17 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04134-4\">doi:10.1038/d41586-026-04134-4</a></p>Authors of animal study failed to mention that they gave the therapy to a girl in China who died.",
+      "link": "https://www.nature.com/articles/d41586-026-04134-4"
+    },
+    {
+      "source": "Nature 最新研究",
+      "title_en": "Light from a lonely planet hints at a trio of exomoons",
+      "title_cn": "Light from a lonely planet hints at a trio of exomoons",
+      "desc_en": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04075-y\">doi:10.1038/d41586-026-04075-y</a></p>Young, star-forming regions might be a good place to detect elusive extrasolar satellites.",
+      "desc_cn": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04075-y\">doi:10.1038/d41586-026-04075-y</a></p>Young, star-forming regions might be a good place to detect elusive extrasolar satellites.",
+      "link": "https://www.nature.com/articles/d41586-026-04075-y"
+    },
+    {
+      "source": "Nature 最新研究",
+      "title_en": "Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl<sub>3</sub>",
+      "title_cn": "Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl<sub>3</sub>",
+      "desc_en": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11526-z\">doi:10.1038/s41586-026-11526-z</a></p>Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl<sub>3</sub>",
+      "desc_cn": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11526-z\">doi:10.1038/s41586-026-11526-z</a></p>Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl<sub>3</sub>",
+      "link": "https://www.nature.com/articles/s41586-026-11526-z"
+    },
+    {
+      "source": "Nature 最新研究",
+      "title_en": "Europe embarks on human spaceflight programme in ‘historic’ move",
+      "title_cn": "Europe embarks on human spaceflight programme in ‘historic’ move",
+      "desc_en": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04137-1\">doi:10.1038/d41586-026-04137-1</a></p>Europe depends heavily on NASA to fly astronauts to space — now it has decided to end reliance on partners.",
+      "desc_cn": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04137-1\">doi:10.1038/d41586-026-04137-1</a></p>Europe depends heavily on NASA to fly astronauts to space — now it has decided to end reliance on partners.",
+      "link": "https://www.nature.com/articles/d41586-026-04137-1"
+    },
+    {
+      "source": "BBC 国际新闻",
+      "title_en": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "title_cn": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "desc_en": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "desc_cn": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC 国际新闻",
+      "title_en": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "title_cn": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "desc_en": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "desc_cn": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC 国际新闻",
+      "title_en": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "title_cn": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "desc_en": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "desc_cn": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC 国际新闻",
+      "title_en": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "title_cn": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "desc_en": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "desc_cn": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
