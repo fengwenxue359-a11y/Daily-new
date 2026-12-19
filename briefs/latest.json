@@ -1,6 +1,14 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "items": [
+    {
+      "source": "Huberman Lab (YouTube)",
+      "title_en": "THE PROCESS OF BRAIN CHANGE: NEUROPLASTICITY",
+      "title_cn": "THE PROCESS OF BRAIN CHANGE: NEUROPLASTICITY",
+      "desc_en": "The human brain can modify itself through deliberate attempts to learn— new motor skills, cognitive skills, emotional skills, or their combination.\n\nStarting in our mid 20s, most all forms of adaptive brain changes— meaning the type we want (as opposed to stroke or TBI induced plasticity etc) involves taking the following steps:\n\n1 Get Alert (because it’s a prerequisite to…)\n\n2 Focus (on the thing you’re trying to learn)\n\n3 Make deliberate attempts to do the new thing\n\n4 Make errors (make it challenging)\n\n5 Limit the duration of the learning bout to when your focus starts to drop off significa",
+      "desc_cn": "The human brain can modify itself through deliberate attempts to learn— new motor skills, cognitive skills, emotional skills, or their combination.\n\nStarting in our mid 20s, most all forms of adaptive brain changes— meaning the type we want (as opposed to stroke or TBI induced plasticity etc) involves taking the following steps:\n\n1 Get Alert (because it’s a prerequisite to…)\n\n2 Focus (on the thing you’re trying to learn)\n\n3 Make deliberate attempts to do the new thing\n\n4 Make errors (make it challenging)\n\n5 Limit the duration of the learning bout to when your focus starts to drop off significa",
+      "link": "https://www.youtube.com/shorts/rmUBOdXRjSA"
+    },
     {
       "source": "Huberman Lab (YouTube)",
       "title_en": "Essentials: How Your Brain's Reward Circuits Drive Your Choices | Dr. Robert Malenka",
@@ -24,14 +32,6 @@
       "desc_en": "My guest on the Huberman Lab podcast out today is Dr. Daniel Lieberman, PhD, professor of Human Evolutionary Biology at Harvard University. Dan is a renowned scientist and author expert on the specific forms of exercise, nutrition, and lifestyle factors that are most impactful for improving your vigor and health.\n\nHe explains how a “mismatch” between our evolved biology and modern lifestyle is the primary reason for almost all physical health impairments.\n\nHe also shares tools for significantly increasing your vigor and healthspan, including lesser-known yet potent ways to improve your heart h",
       "desc_cn": "My guest on the Huberman Lab podcast out today is Dr. Daniel Lieberman, PhD, professor of Human Evolutionary Biology at Harvard University. Dan is a renowned scientist and author expert on the specific forms of exercise, nutrition, and lifestyle factors that are most impactful for improving your vigor and health.\n\nHe explains how a “mismatch” between our evolved biology and modern lifestyle is the primary reason for almost all physical health impairments.\n\nHe also shares tools for significantly increasing your vigor and healthspan, including lesser-known yet potent ways to improve your heart h",
       "link": "https://www.youtube.com/shorts/kuKBOvGO_jg"
-    },
-    {
-      "source": "Huberman Lab (YouTube)",
-      "title_en": "Maximize Whole-Body Health & Vigor with Science | Dr. Daniel Lieberman",
-      "title_cn": "Maximize Whole-Body Health & Vigor with Science | Dr. Daniel Lieberman",
-      "desc_en": "Dr. Daniel Lieberman, PhD, is a professor of Human Evolutionary Biology at Harvard University and a renowned expert on the specific forms of exercise, nutrition, and lifestyle factors that are most impactful for improving your vigor and health. He explains how a “mismatch” between our evolved biology and modern lifestyle is the primary reason for almost all physical health impairments. He also shares tools for significantly increasing your vigor and healthspan, including lesser-known yet potent ways to improve your heart health, bone strength and density, endurance, strength, posture, and ment",
-      "desc_cn": "Dr. Daniel Lieberman, PhD, is a professor of Human Evolutionary Biology at Harvard University and a renowned expert on the specific forms of exercise, nutrition, and lifestyle factors that are most impactful for improving your vigor and health. He explains how a “mismatch” between our evolved biology and modern lifestyle is the primary reason for almost all physical health impairments. He also shares tools for significantly increasing your vigor and healthspan, including lesser-known yet potent ways to improve your heart health, bone strength and density, endurance, strength, posture, and ment",
-      "link": "https://www.youtube.com/watch?v=FKK-gwyFvz8"
     },
     {
       "source": "华尔街日报 - 科技",
@@ -99,67 +99,67 @@
     },
     {
       "source": "Nature 最新研究",
-      "title_en": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
-      "title_cn": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
-      "desc_en": "<p>Nature, Published online: 17 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04072-1\">doi:10.1038/d41586-026-04072-1</a></p>Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea.",
-      "desc_cn": "<p>Nature, Published online: 17 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04072-1\">doi:10.1038/d41586-026-04072-1</a></p>Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea.",
-      "link": "https://www.nature.com/articles/d41586-026-04072-1"
+      "title_en": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "title_cn": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "desc_en": "<p>Nature, Published online: 18 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11216-w\">doi:10.1038/s41586-026-11216-w</a></p>Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "desc_cn": "<p>Nature, Published online: 18 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11216-w\">doi:10.1038/s41586-026-11216-w</a></p>Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "link": "https://www.nature.com/articles/s41586-026-11216-w"
     },
     {
       "source": "Nature 最新研究",
-      "title_en": "Naked mole rats can breathe through their skin",
-      "title_cn": "Naked mole rats can breathe through their skin",
-      "desc_en": "<p>Nature, Published online: 17 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04132-6\">doi:10.1038/d41586-026-04132-6</a></p>A substantial amount of oxygen flows through the nearly hairless skin of newborn mole rats, which live in deep burrows where fresh air is scarce.",
-      "desc_cn": "<p>Nature, Published online: 17 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04132-6\">doi:10.1038/d41586-026-04132-6</a></p>A substantial amount of oxygen flows through the nearly hairless skin of newborn mole rats, which live in deep burrows where fresh air is scarce.",
-      "link": "https://www.nature.com/articles/d41586-026-04132-6"
+      "title_en": "Magical leaves and dug-up poetry: Books in brief",
+      "title_cn": "Magical leaves and dug-up poetry: Books in brief",
+      "desc_en": "<p>Nature, Published online: 18 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04046-3\">doi:10.1038/d41586-026-04046-3</a></p>Andrew Robinson reviews five of the best science picks.",
+      "desc_cn": "<p>Nature, Published online: 18 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04046-3\">doi:10.1038/d41586-026-04046-3</a></p>Andrew Robinson reviews five of the best science picks.",
+      "link": "https://www.nature.com/articles/d41586-026-04046-3"
     },
     {
       "source": "Nature 最新研究",
-      "title_en": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
-      "title_cn": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
-      "desc_en": "<p>Nature, Published online: 17 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04022-x\">doi:10.1038/d41586-026-04022-x</a></p>Researchers extend the cell-free protein-expression toolbox to encompass peptides that are sensitive to oxygen.",
-      "desc_cn": "<p>Nature, Published online: 17 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04022-x\">doi:10.1038/d41586-026-04022-x</a></p>Researchers extend the cell-free protein-expression toolbox to encompass peptides that are sensitive to oxygen.",
-      "link": "https://www.nature.com/articles/d41586-026-04022-x"
+      "title_en": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+      "title_cn": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+      "desc_en": "<p>Nature, Published online: 18 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11410-w\">doi:10.1038/s41586-026-11410-w</a></p>Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+      "desc_cn": "<p>Nature, Published online: 18 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11410-w\">doi:10.1038/s41586-026-11410-w</a></p>Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+      "link": "https://www.nature.com/articles/s41586-026-11410-w"
     },
     {
       "source": "Nature 最新研究",
-      "title_en": "What does Jason Arday’s death mean for sociology?",
-      "title_cn": "What does Jason Arday’s death mean for sociology?",
-      "desc_en": "<p>Nature, Published online: 17 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03873-8\">doi:10.1038/d41586-026-03873-8</a></p>Sociologists and education researchers seek to draw lessons from a tragedy, and consider how academia should respond.",
-      "desc_cn": "<p>Nature, Published online: 17 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03873-8\">doi:10.1038/d41586-026-03873-8</a></p>Sociologists and education researchers seek to draw lessons from a tragedy, and consider how academia should respond.",
-      "link": "https://www.nature.com/articles/d41586-026-03873-8"
+      "title_en": "Briefing Chat: What's in store for AI in 2027?",
+      "title_cn": "Briefing Chat: What's in store for AI in 2027?",
+      "desc_en": "<p>Nature, Published online: 18 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04172-y\">doi:10.1038/d41586-026-04172-y</a></p>We hear what scientists at the NeurIPS AI conference think the next year holds.",
+      "desc_cn": "<p>Nature, Published online: 18 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04172-y\">doi:10.1038/d41586-026-04172-y</a></p>We hear what scientists at the NeurIPS AI conference think the next year holds.",
+      "link": "https://www.nature.com/articles/d41586-026-04172-y"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "title_cn": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "desc_en": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "desc_cn": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+      "title_en": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "title_cn": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "desc_en": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "desc_cn": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "title_cn": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "desc_en": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "desc_cn": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+      "title_en": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "title_cn": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "desc_en": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "desc_cn": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-      "title_cn": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-      "desc_en": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "desc_cn": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+      "title_en": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "title_cn": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "desc_en": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "desc_cn": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-      "title_cn": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-      "desc_en": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "desc_cn": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+      "title_en": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "title_cn": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "desc_en": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "desc_cn": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
