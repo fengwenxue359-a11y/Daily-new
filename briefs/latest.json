@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "items": [
     {
       "source": "Huberman Lab (YouTube)",
@@ -67,6 +67,14 @@
     },
     {
       "source": "经济学人 - 国际",
+      "title_en": "Cover Story newsletter: How we made our Christmas issue",
+      "title_cn": "Cover Story newsletter: How we made our Christmas issue",
+      "desc_en": "An exclusive look at how we designed our cover",
+      "desc_cn": "An exclusive look at how we designed our cover",
+      "link": "https://www.economist.com/the-world-this-week/2026/12/19/cover-story-newsletter-how-we-made-our-christmas-issue"
+    },
+    {
+      "source": "经济学人 - 国际",
       "title_en": "Cartoon: Putin continues to challenge reality",
       "title_cn": "Cartoon: Putin continues to challenge reality",
       "desc_en": "A lighter take on the news",
@@ -90,12 +98,12 @@
       "link": "https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia"
     },
     {
-      "source": "经济学人 - 国际",
-      "title_en": "Business",
-      "title_cn": "Business",
-      "desc_en": "",
-      "desc_cn": "",
-      "link": "https://www.economist.com/the-world-this-week/2026/12/10/business"
+      "source": "Nature 最新研究",
+      "title_en": "100 Years of Attenborough: a festive song by <i>Nature</i>",
+      "title_cn": "100 Years of Attenborough: a festive song by <i>Nature</i>",
+      "desc_en": "<p>Nature, Published online: 19 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04164-y\">doi:10.1038/d41586-026-04164-y</a></p>To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.",
+      "desc_cn": "<p>Nature, Published online: 19 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04164-y\">doi:10.1038/d41586-026-04164-y</a></p>To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.",
+      "link": "https://www.nature.com/articles/d41586-026-04164-y"
     },
     {
       "source": "Nature 最新研究",
@@ -122,44 +130,36 @@
       "link": "https://www.nature.com/articles/s41586-026-11410-w"
     },
     {
-      "source": "Nature 最新研究",
-      "title_en": "Briefing Chat: What's in store for AI in 2027?",
-      "title_cn": "Briefing Chat: What's in store for AI in 2027?",
-      "desc_en": "<p>Nature, Published online: 18 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04172-y\">doi:10.1038/d41586-026-04172-y</a></p>We hear what scientists at the NeurIPS AI conference think the next year holds.",
-      "desc_cn": "<p>Nature, Published online: 18 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04172-y\">doi:10.1038/d41586-026-04172-y</a></p>We hear what scientists at the NeurIPS AI conference think the next year holds.",
-      "link": "https://www.nature.com/articles/d41586-026-04172-y"
+      "source": "BBC 国际新闻",
+      "title_en": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "title_cn": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "desc_en": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "desc_cn": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "title_cn": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "desc_en": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "desc_cn": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+      "title_en": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "title_cn": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "desc_en": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "desc_cn": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "title_cn": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "desc_en": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "desc_cn": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+      "title_en": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "title_cn": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "desc_en": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "desc_cn": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "title_cn": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "desc_en": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "desc_cn": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC 国际新闻",
-      "title_en": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "title_cn": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "desc_en": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "desc_cn": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
+      "title_en": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "title_cn": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "desc_en": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "desc_cn": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
