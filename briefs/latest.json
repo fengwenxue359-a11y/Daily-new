@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
     {
       "source": "华尔街日报 - 科技",
@@ -35,6 +35,14 @@
     },
     {
       "source": "经济学人 - 国际",
+      "title_en": "Cartoon: Silent night?",
+      "title_cn": "Cartoon: Silent night?",
+      "desc_en": "A lighter take on the news",
+      "desc_cn": "A lighter take on the news",
+      "link": "https://www.economist.com/the-world-this-week/2026/12/24/cartoon-silent-night"
+    },
+    {
+      "source": "经济学人 - 国际",
       "title_en": "Cover Story newsletter: How we made our Christmas issue",
       "title_cn": "Cover Story newsletter: How we made our Christmas issue",
       "desc_en": "An exclusive look at how we designed our cover",
@@ -56,14 +64,6 @@
       "desc_en": "",
       "desc_cn": "",
       "link": "https://www.economist.com/the-world-this-week/2026/12/17/the-world-this-year-2026"
-    },
-    {
-      "source": "经济学人 - 国际",
-      "title_en": "Cover Story newsletter: How Putin’s war is wrecking Russia",
-      "title_cn": "Cover Story newsletter: How Putin’s war is wrecking Russia",
-      "desc_en": "An exclusive look at how we designed our cover",
-      "desc_cn": "An exclusive look at how we designed our cover",
-      "link": "https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia"
     },
     {
       "source": "Nature 最新研究",
@@ -99,35 +99,35 @@
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "title_cn": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "desc_en": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "desc_cn": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+      "title_en": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "title_cn": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "desc_en": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "desc_cn": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "US and China agree to extend trade truce by six months",
-      "title_cn": "US and China agree to extend trade truce by six months",
-      "desc_en": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "desc_cn": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+      "title_en": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "title_cn": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "desc_en": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "desc_cn": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "title_cn": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "desc_en": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "desc_cn": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+      "title_en": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "title_cn": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "desc_en": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "desc_cn": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "title_cn": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "desc_en": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-      "desc_cn": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+      "title_en": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "title_cn": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "desc_en": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "desc_cn": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
