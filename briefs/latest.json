@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "items": [
     {
       "source": "华尔街日报 - 科技",
@@ -35,6 +35,14 @@
     },
     {
       "source": "经济学人 - 国际",
+      "title_en": "Cover Story newsletter: Change in Cuba requires patience. Donald Trump has none",
+      "title_cn": "Cover Story newsletter: Change in Cuba requires patience. Donald Trump has none",
+      "desc_en": "An exclusive look at how we designed our cover",
+      "desc_cn": "An exclusive look at how we designed our cover",
+      "link": "https://www.economist.com/the-world-this-week/2027/01/01/cover-story-newsletter-change-in-cuba-requires-patience-donald-trump-has-none"
+    },
+    {
+      "source": "经济学人 - 国际",
       "title_en": "Cartoon: A looming threat for 2027",
       "title_cn": "Cartoon: A looming threat for 2027",
       "desc_en": "A lighter take on the news",
@@ -56,14 +64,6 @@
       "desc_en": "Ben Shmulevitch, our cover art director, looks back on the most memorable cover designs of 2026",
       "desc_cn": "Ben Shmulevitch, our cover art director, looks back on the most memorable cover designs of 2026",
       "link": "https://www.economist.com/the-world-this-week/2026/12/30/cover-story-newsletter-reflecting-on-a-year-of-covers"
-    },
-    {
-      "source": "经济学人 - 国际",
-      "title_en": "Cartoon: Silent night?",
-      "title_cn": "Cartoon: Silent night?",
-      "desc_en": "A lighter take on the news",
-      "desc_cn": "A lighter take on the news",
-      "link": "https://www.economist.com/the-world-this-week/2026/12/24/cartoon-silent-night"
     },
     {
       "source": "Nature 最新研究",
@@ -99,35 +99,35 @@
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "At least 60 dead after avalanche buries Kashmir village",
-      "title_cn": "At least 60 dead after avalanche buries Kashmir village",
-      "desc_en": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-      "desc_cn": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+      "title_en": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "title_cn": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "desc_en": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "desc_cn": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "title_cn": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "desc_en": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "desc_cn": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+      "title_en": "Inside Havana shipyard targeted by US strikes",
+      "title_cn": "Inside Havana shipyard targeted by US strikes",
+      "desc_en": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "desc_cn": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "'The toughest year for Cubans' - BBC reports from Havana",
-      "title_cn": "'The toughest year for Cubans' - BBC reports from Havana",
-      "desc_en": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "desc_cn": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
+      "title_en": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "title_cn": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "desc_en": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "desc_cn": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC 国际新闻",
-      "title_en": "Trump says US working to get stranded Americans out of Cuba",
-      "title_cn": "Trump says US working to get stranded Americans out of Cuba",
-      "desc_en": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "desc_cn": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+      "title_en": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "title_cn": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "desc_en": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "desc_cn": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
